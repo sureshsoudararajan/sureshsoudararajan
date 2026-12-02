@@ -1,5 +1,5 @@
 <div align="center">
-# Hi, I'm Suresh 👋
+## Hi, I'm Suresh 👋
  
 ### Open Source Builder · DevOps Learner · Technical Writer
  
@@ -9,7 +9,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-sureshsoudararajan-181717?style=for-the-badge&logo=github)](https://github.com/sureshsoudararajan?tab=repositories)
  
 </div>
----
  
 ## 🧭 About Me
  
@@ -82,8 +81,8 @@ I'm following a structured 180-day plan and building hands-on projects along the
 - [x] Jenkins pipelines and CI/CD
 - [x] GitHub Actions workflows
 - [x] AWS core services and cloud networking
-- [ ] Kubernetes
-- [ ] Terraform and Ansible
+- [x] Kubernetes
+- [x] Terraform and Ansible
 - [ ] Monitoring and observability (Prometheus, Grafana, ELK)
 - [ ] Capstone project
 ---
@@ -97,7 +96,7 @@ I like open source, clear documentation and tools that solve real problems. Issu
 ---
  
 <div align="center">
-**Build something useful. Keep learning. Share what you know.**
+## Build something useful. Keep learning. Share what you know.
  
 </div>
  
